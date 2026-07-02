@@ -1,0 +1,3 @@
+admin admin123 0
+kasir01 kasir123 1
+gudang01 gudang123 2

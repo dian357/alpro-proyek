@@ -1,0 +1,3 @@
+M001 Oreo_Sundae 16000 1
+M002 Ice_Cream_Cone 8000 1
+M003 Strawberry_Shake 18000 1

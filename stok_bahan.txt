@@ -1,0 +1,5 @@
+1 12 12 1 21 1122 121
+1 121 es_batu 2 pcs 10000 bagus
+1 133 boba 3 pcs 50000 bagus
+1 B01 Susu_Liquid_Es_Krim 150000 ml 50 2
+1 114 cream 10 pcs 100000 bagus
